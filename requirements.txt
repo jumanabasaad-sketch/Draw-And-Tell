@@ -1,0 +1,18 @@
+# التطبيق (الخلفية)
+fastapi
+uvicorn
+python-multipart
+pydantic
+numpy
+scipy
+scikit-learn
+joblib
+pillow
+torch
+transformers==4.44.2
+faster-whisper
+edge-tts
+av==15.1.0
+text2tashkeel
+# التقييم والرسوم
+matplotlib

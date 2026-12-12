@@ -1,0 +1,12 @@
+﻿1.jpg = sadness
+2.jpg = sadness
+3.jpg = happiness
+4.jpg = happiness
+5.jpg = sadness
+6.jpg = happiness
+7.jpg = happiness
+8.jpg = happiness
+9.jpg = happiness
+10.jpg = sadness
+11.jpg = sadness
+12.jpg = sadness

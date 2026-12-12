@@ -1,0 +1,5 @@
+-r requirements.txt
+# اختبارات الحسابات (fastapi.testclient)
+httpx2
+# مقارنة نماذج لغوية اختيارياً في training/eval_story.py --llm
+# anthropic
