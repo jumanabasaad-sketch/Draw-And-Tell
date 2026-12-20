@@ -1,7 +1,0 @@
-﻿النموذج,macro-F1 (المتوسط),الانحراف
-multilingual-E5-small + LogReg,0.925,0.054
-الوكيل الحالي (كلمات + TF-IDF),0.914,0.048
-كلمات + AraBERT,0.885,0.078
-AraBERT (aubmindlab/bert-base-arabertv02) + LogReg,0.859,0.091
-TF-IDF + LogReg,0.824,0.069
-MARBERT (UBC-NLP/MARBERT) + LogReg,0.705,0.114
