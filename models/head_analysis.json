@@ -1,0 +1,366 @@
+{
+ "C": 10,
+ "calibration": {
+  "T": 1.0042312217150984,
+  "n_test": 1632,
+  "raw": {
+   "accuracy": 0.7267156862745098,
+   "ECE": 0.029284056020425824,
+   "Brier": 0.1800422915655047,
+   "mean_confidence": 0.7211766242980957
+  },
+  "buckets": [
+   {
+    "range": [
+     0.5,
+     0.6
+    ],
+    "n": 353,
+    "accuracy": 0.5410764872521246,
+    "mean_conf": 0.5457510948181152,
+    "ci95": [
+     0.4889291377782326,
+     0.592339413870454
+    ]
+   },
+   {
+    "range": [
+     0.6,
+     0.7
+    ],
+    "n": 410,
+    "accuracy": 0.675609756097561,
+    "mean_conf": 0.649469792842865,
+    "ci95": [
+     0.6288455600456699,
+     0.7191136591338423
+    ]
+   },
+   {
+    "range": [
+     0.7,
+     0.8
+    ],
+    "n": 362,
+    "accuracy": 0.7458563535911602,
+    "mean_conf": 0.7481507062911987,
+    "ci95": [
+     0.6985854777345358,
+     0.7879638922660327
+    ]
+   },
+   {
+    "range": [
+     0.8,
+     0.9
+    ],
+    "n": 338,
+    "accuracy": 0.849112426035503,
+    "mean_conf": 0.8474186062812805,
+    "ci95": [
+     0.8070419710427431,
+     0.8833362626186955
+    ]
+   },
+   {
+    "range": [
+     0.9,
+     1.0
+    ],
+    "n": 169,
+    "accuracy": 0.9526627218934911,
+    "mean_conf": 0.9512986540794373,
+    "ci95": [
+     0.9093821731173413,
+     0.9758213889880776
+    ]
+   }
+  ],
+  "selective": [
+   {
+    "tau": 0.5,
+    "coverage": 1.0,
+    "accuracy": 0.7267156862745098
+   },
+   {
+    "tau": 0.6,
+    "coverage": 0.7837009803921569,
+    "accuracy": 0.777951524628616
+   },
+   {
+    "tau": 0.7,
+    "coverage": 0.5324754901960784,
+    "accuracy": 0.8262370540851554
+   },
+   {
+    "tau": 0.8,
+    "coverage": 0.31066176470588236,
+    "accuracy": 0.883629191321499
+   },
+   {
+    "tau": 0.9,
+    "coverage": 0.10355392156862746,
+    "accuracy": 0.9526627218934911
+   }
+  ],
+  "temperature": {
+   "accuracy": 0.7267156862745098,
+   "ECE": 0.02982602838207695,
+   "Brier": 0.18005559960400633,
+   "mean_confidence": 0.7205519676208496
+  }
+ },
+ "errors": {
+  "confusion_matrix(rows=true سعادة,حزن; cols=pred)": [
+   [
+    624,
+    192
+   ],
+   [
+    254,
+    562
+   ]
+  ],
+  "n_errors": 446,
+  "most_confident_errors": [
+   {
+    "rank": 1,
+    "true": "سعادة",
+    "pred": "حزن",
+    "conf": 0.9775307774543762,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Happiness\\280-5K-1911-M-H.jpg"
+   },
+   {
+    "rank": 2,
+    "true": "سعادة",
+    "pred": "حزن",
+    "conf": 0.9358257055282593,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Happiness\\101-1I-815-M-H.jpg"
+   },
+   {
+    "rank": 3,
+    "true": "سعادة",
+    "pred": "حزن",
+    "conf": 0.9351382255554199,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Happiness\\112-3F-656-M-H.jpg"
+   },
+   {
+    "rank": 4,
+    "true": "سعادة",
+    "pred": "حزن",
+    "conf": 0.9231199622154236,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Happiness\\101-1H-322-F-H.jpg"
+   },
+   {
+    "rank": 5,
+    "true": "حزن",
+    "pred": "سعادة",
+    "conf": 0.9090092182159424,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Sadness\\112-3A-971-F-S.jpg"
+   },
+   {
+    "rank": 6,
+    "true": "حزن",
+    "pred": "سعادة",
+    "conf": 0.9089261889457703,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Sadness\\240-7C-87-F-S.jpg"
+   },
+   {
+    "rank": 7,
+    "true": "سعادة",
+    "pred": "حزن",
+    "conf": 0.9057406783103943,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Happiness\\230-6E-951-M-H.jpg"
+   },
+   {
+    "rank": 8,
+    "true": "سعادة",
+    "pred": "حزن",
+    "conf": 0.9029964804649353,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Happiness\\101-1I-450-F-H.jpg"
+   },
+   {
+    "rank": 9,
+    "true": "سعادة",
+    "pred": "حزن",
+    "conf": 0.8996278047561646,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Happiness\\230-8A-436-F-H.jpg"
+   },
+   {
+    "rank": 10,
+    "true": "حزن",
+    "pred": "سعادة",
+    "conf": 0.8975034356117249,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Sadness\\106-3B-1763-F-S.jpg"
+   },
+   {
+    "rank": 11,
+    "true": "حزن",
+    "pred": "سعادة",
+    "conf": 0.8970259428024292,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Sadness\\102-4F-206-M-S.jpg"
+   },
+   {
+    "rank": 12,
+    "true": "حزن",
+    "pred": "سعادة",
+    "conf": 0.8960831761360168,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Sadness\\105-4A-190-M-S.jpg"
+   },
+   {
+    "rank": 13,
+    "true": "سعادة",
+    "pred": "حزن",
+    "conf": 0.8939629793167114,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Happiness\\250-7H-596-F-H.jpg"
+   },
+   {
+    "rank": 14,
+    "true": "سعادة",
+    "pred": "حزن",
+    "conf": 0.8889551162719727,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Happiness\\213-8A-282-M-H.jpg"
+   },
+   {
+    "rank": 15,
+    "true": "سعادة",
+    "pred": "حزن",
+    "conf": 0.8862730264663696,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Happiness\\101-1I-348-M-H.jpg"
+   },
+   {
+    "rank": 16,
+    "true": "سعادة",
+    "pred": "حزن",
+    "conf": 0.88456791639328,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Happiness\\106-3C-1263-M-H.jpg"
+   },
+   {
+    "rank": 17,
+    "true": "سعادة",
+    "pred": "حزن",
+    "conf": 0.8825497627258301,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Happiness\\112-4F-432-F-H.jpg"
+   },
+   {
+    "rank": 18,
+    "true": "حزن",
+    "pred": "سعادة",
+    "conf": 0.8758448362350464,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Sadness\\280-5K-1911-M-S.jpg"
+   },
+   {
+    "rank": 19,
+    "true": "حزن",
+    "pred": "سعادة",
+    "conf": 0.875784158706665,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Sadness\\250-7G-1174-F-S.jpg"
+   },
+   {
+    "rank": 20,
+    "true": "حزن",
+    "pred": "سعادة",
+    "conf": 0.8724262714385986,
+    "file": "C:\\Users\\Lenovo\\Downloads\\NLP\\pythonProjectNLP\\data\\Dataset\\Images\\Emotion\\test\\Sadness\\214-7Q-1331-M-S.jpg"
+   }
+  ]
+ },
+ "learning_curve": {
+  "CLIP (طريقتنا)": {
+   "50": {
+    "acc_mean": 0.646875,
+    "acc_sd": 0.018417144363530223,
+    "f1_mean": 0.6460001252527781
+   },
+   "100": {
+    "acc_mean": 0.6855392156862745,
+    "acc_sd": 0.01357420564953114,
+    "f1_mean": 0.6845607108307129
+   },
+   "200": {
+    "acc_mean": 0.6925245098039214,
+    "acc_sd": 0.011747459785787099,
+    "f1_mean": 0.6921526964776125
+   },
+   "400": {
+    "acc_mean": 0.7140318627450981,
+    "acc_sd": 0.006103199557488136,
+    "f1_mean": 0.7134788495856033
+   },
+   "800": {
+    "acc_mean": 0.728860294117647,
+    "acc_sd": 0.005447920767253744,
+    "f1_mean": 0.7284899824233
+   },
+   "1200": {
+    "acc_mean": 0.7275122549019608,
+    "acc_sd": 0.0013438549141826734,
+    "f1_mean": 0.7270908797703058
+   }
+  },
+  "ResNet50 مجمّد": {
+   "50": {
+    "acc_mean": 0.5899509803921569,
+    "acc_sd": 0.026296404032717165,
+    "f1_mean": 0.5879258878161877
+   },
+   "100": {
+    "acc_mean": 0.6095588235294118,
+    "acc_sd": 0.01620893207606599,
+    "f1_mean": 0.6087665595550595
+   },
+   "200": {
+    "acc_mean": 0.632781862745098,
+    "acc_sd": 0.007239992380343743,
+    "f1_mean": 0.632535757588789
+   },
+   "400": {
+    "acc_mean": 0.6484068627450981,
+    "acc_sd": 0.006021136517910902,
+    "f1_mean": 0.6483171148478235
+   },
+   "800": {
+    "acc_mean": 0.6566176470588235,
+    "acc_sd": 0.004512733490078898,
+    "f1_mean": 0.6565110359934371
+   },
+   "1200": {
+    "acc_mean": 0.6568627450980393,
+    "acc_sd": 1.1102230246251565e-16,
+    "f1_mean": 0.6567617101823754
+   }
+  },
+  "MobileNetV2 مجمّد": {
+   "50": {
+    "acc_mean": 0.5803921568627451,
+    "acc_sd": 0.016319738416290953,
+    "f1_mean": 0.5794281035234194
+   },
+   "100": {
+    "acc_mean": 0.6043504901960783,
+    "acc_sd": 0.013717965593239428,
+    "f1_mean": 0.6038136953269001
+   },
+   "200": {
+    "acc_mean": 0.622671568627451,
+    "acc_sd": 0.014395728539821597,
+    "f1_mean": 0.6223469465622913
+   },
+   "400": {
+    "acc_mean": 0.6300245098039216,
+    "acc_sd": 0.005634590163025787,
+    "f1_mean": 0.6298651088097162
+   },
+   "800": {
+    "acc_mean": 0.6345588235294117,
+    "acc_sd": 0.008601160365375777,
+    "f1_mean": 0.6345263038745522
+   },
+   "1200": {
+    "acc_mean": 0.6390931372549018,
+    "acc_sd": 1.1102230246251565e-16,
+    "f1_mean": 0.6390919177071541
+   }
+  }
+ }
+}
