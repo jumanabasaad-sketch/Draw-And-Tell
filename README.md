@@ -1,5 +1,8 @@
 # Draw & Tell – أرسم وأحكي
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jumanabasaad-sketch/Draw-And-Tell/blob/main/notebooks/draw_and_tell_reproduce.ipynb)
+
+
 CS 463 (NLP), Taibah University · Jumana Basaad, Asma Musaad · Supervisor: Dr. Sakhaa Alsaedi
 
 **EN.** An adult uploads/draws a child's drawing and records or types the child's words. CLIP (drawing) and an E5 text model only *suggest* an emotion (happiness / sadness). The adult confirms emotion, cause and need; a safe Arabic story is built from the confirmed answers only and read aloud (ar-SA-HamedNeural). A care alert tells the adult when the words suggest harm. **Supportive, not diagnostic. Not tested with children.**
